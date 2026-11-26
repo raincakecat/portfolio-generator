@@ -4,7 +4,7 @@
   "exclude": [],
   "manual_overrides": {
     "portfolio-generator": {
-      "description": "Builds a project portfolio from public GitHub repositories, with an Astro site, a Codex plugin template, and live username lookup."
+      "description": "Builds a project portfolio from public GitHub repositories, with an Astro site, an installable plugin template, and live username lookup."
     },
     "crystal-events": {
       "description": "A Paper plugin for Minecraft Crystal PvP tournaments, with configurable arenas, kits, a gulag, host commands, preflight checks, and reset tools."

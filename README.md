@@ -59,7 +59,7 @@ GitHub Actions provides `GITHUB_TOKEN` automatically. No personal access token i
 
 ## Data and descriptions
 
-The generator reads repository metadata, file trees, README files, common dependency manifests, and recent commits. It extracts a useful README introduction even from short READMEs, uses a repository description when no useful introduction exists, and falls back to a rule-based description only when neither is available. It does not call an AI service. `generator/summary-cache.json` stores descriptions locally and is ignored by Git.
+The generator reads repository metadata, file trees, README files, common dependency manifests, and recent commits. It extracts a useful README introduction even from short READMEs, uses a repository description when no useful introduction exists, and falls back to a rule-based description only when neither is available. `generator/summary-cache.json` stores descriptions locally and is ignored by Git.
 
 Project categories use each repository's name, description, topics, README opening, dependencies, and project files. The same rules apply to every account in the live lookup. They cover MCP servers, wikis, flashcards, desktop and mobile apps, libraries, CLI tools, APIs, games, blogs, benchmarks, package repositories, project generators, and more. The short description takes priority so incidental README instructions do not override the project's purpose. When there is too little evidence, the site uses **Software Project**. Use `manual_overrides` for projects that need a specific category.
 
@@ -81,9 +81,9 @@ Manual overrides are applied after generation. Example:
 
 Run `npm test` for generator checks, `cd site && npm run build` for the static build, and `npm audit --omit=dev` in both directories to check installed dependencies.
 
-## Codex plugin
+## Installable plugin
 
-`plugins/portfolio-generator/` is an installable Codex plugin with a reusable project template and a `create-portfolio` skill. `.agents/plugins/marketplace.json` makes it discoverable as a repository marketplace. After cloning the repository, run `codex plugin marketplace add .` from its root, then `codex plugin add portfolio-generator@portfolio_generator`. The plugin copies its template into a new project, configures a GitHub username, and runs generation and build checks.
+`plugins/portfolio-generator/` contains the plugin with a reusable project template and a `create-portfolio` skill. `.agents/plugins/marketplace.json` makes it discoverable as a repository marketplace. After cloning the repository, run `codex plugin marketplace add .` from its root, then `codex plugin add portfolio-generator@portfolio_generator`. The plugin copies its template into a new project, configures a GitHub username, and runs generation and build checks.
 
 ## License
 

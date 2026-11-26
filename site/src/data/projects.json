@@ -10,7 +10,7 @@
       "tech_stack": [
         "Astro"
       ],
-      "description": "Builds a project portfolio from public GitHub repositories, with an Astro site, a Codex plugin template, and live username lookup.",
+      "description": "Builds a project portfolio from public GitHub repositories, with an Astro site, an installable plugin template, and live username lookup.",
       "status": "active",
       "last_commit_at": "2026-09-26T15:23:45Z",
       "commit_count_90d": 6,
@@ -73,7 +73,7 @@
         "discord.js",
         "Supabase"
       ],
-      "description": "A comprehensive Discord support ticket bot designed for managing dev work customers. Features AI auto-reply, customer management, encrypted notes, pattern analysis, and more.",
+      "description": "A comprehensive Discord support ticket bot designed for managing dev work customers. Features automatic replies, customer management, encrypted notes, pattern analysis, and more.",
       "status": "active",
       "last_commit_at": "2026-08-21T03:33:01Z",
       "commit_count_90d": 2,
